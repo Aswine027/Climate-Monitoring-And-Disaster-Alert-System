@@ -1,0 +1,306 @@
+/* 
+body, html {
+  min-height: 100vh;
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.auth-container {
+  max-width: 400px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+  background-color: #1f1f1f;
+  box-shadow: 0 0 15px #0a74da;
+  color: #e0e0e0;
+}
+
+.auth-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0a74da;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-container input {
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1.5px solid #333;
+  border-radius: 8px;
+  background-color: #2b2b2b;
+  color: #e0e0e0;
+  font-size: 16px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.auth-container input::placeholder {
+  color: #7f8fa4;
+}
+
+.auth-container input:focus {
+  outline: none;
+  border-color: #0a74da;
+  box-shadow: 0 0 8px #0a74da;
+}
+
+.auth-container button {
+  padding: 12px;
+  background-color: #0a74da;
+  color: white;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px #0a74da;
+  transition: background-color 0.3s ease;
+}
+
+.auth-container button:hover {
+  background-color: #065bb5;
+  box-shadow: 0 6px 18px #065bb5;
+}
+
+.auth-container p {
+  text-align: center;
+  margin-top: 15px;
+  color: #a0a0a0;
+}
+
+.auth-container a {
+  color: #0a74da;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-container a:hover {
+  text-decoration: underline;
+} 
+
+
+second code 
+
+html, body, #root {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  background: #181818;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+.dashboard-row {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+.dashboard-alerts-panel {
+  flex: 0 0 25vw;
+  width: 25vw;
+  min-width: 250px;
+  max-width: 400px;
+  background: #1a1a1a;
+  color: #e0e0e0;
+  padding: 32px 24px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+.alerts-title {
+  font-size: 1.35rem;
+  font-weight: bold;
+  color: #39a0ed;
+  margin-bottom: 18px;
+}
+.alert-item {
+  background: #292d32;
+  border-radius: 9px;
+  padding: 16px 12px;
+  margin-bottom: 14px;
+  font-size: 1.04rem;
+  line-height: 1.4;
+}
+
+.map-container {
+  flex: 1 1 75vw;
+  width: 75vw;
+  background: #181818;
+  padding: 32px 28px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: stretch;
+  position: relative;
+}
+#map {
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  background: #222;
+}
+
+@media (max-width: 900px) {
+  .dashboard-row {
+    flex-direction: column;
+  }
+  .dashboard-alerts-panel, .map-container {
+    height: 50vh;
+    width: 100vw;
+    min-width: 0;
+    padding: 18px;
+  }
+  #map {
+    height: 100%;
+  }
+}*/
+html,
+body,
+#root {
+  height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  background: #181818;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.dashboard-row {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+/* Alerts panel 25% */
+.dashboard-alerts-panel {
+  flex: 0 0 25vw;
+  width: 25vw;
+  min-width: 250px;
+  max-width: 400px;
+  background: #1a1a1a;
+  color: #e0e0e0;
+  padding: 32px 24px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.alerts-title {
+  font-size: 1.35rem;
+  font-weight: bold;
+  color: #39a0ed;
+  margin-bottom: 18px;
+}
+
+.alert-item {
+  background: #292d32;
+  border-radius: 9px;
+  padding: 16px 12px;
+  margin-bottom: 14px;
+  font-size: 1.04rem;
+  line-height: 1.4;
+}
+
+/* Map panel 75% */
+.map-container {
+  flex: 1 1 75vw; /* If you wrap CoastalGuardApp in this class */
+  width: 75vw;
+  background: #181818;
+  padding: 32px 28px;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+#map {
+  width: 100%;
+  flex-grow: 1;
+  border-radius: 14px;
+  background: #222;
+  min-height: 600px;
+}
+
+/* Weather result styling */
+#weather-result {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #fff;
+  padding: 14px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.2);
+  min-width: 240px;
+  font-size: 16px;
+  user-select: none;
+  color: #222;
+  z-index: 3000;
+}
+
+/* Search bar inside CoastalGuardApp */
+.search-bar-container {
+  display: flex;
+  padding: 12px 0;
+  gap: 8px;
+}
+
+.search-input-map {
+  flex-grow: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+
+.search-button-map {
+  background-color: #39a0ed;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .dashboard-row {
+    flex-direction: column;
+  }
+  .dashboard-alerts-panel,
+  .map-container {
+    height: 50vh;
+    width: 100vw;
+    min-width: 0;
+    padding: 18px;
+  }
+  #map {
+    min-height: 300px;
+  }
+}
+
